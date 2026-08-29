@@ -5,7 +5,7 @@ import AdminProducts from "./AdminProducts";
 import AdminOrders from "./AdminOrders";
 import AdminFulfillment from "./AdminFulfillment";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://samsecstore.onrender.com";
 
 export default function AdminShell() {
   const [token, setToken] = useState(() => localStorage.getItem("admin_token") || "");

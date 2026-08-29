@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://samsecstore.onrender.com";
 
 export default function AdminLogin({ onAuthenticated }) {
   const [username, setUsername] = useState("");
