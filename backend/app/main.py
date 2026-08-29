@@ -32,9 +32,11 @@ from backend.app.models import (
     Product,
     Supplier,
 )
+from backend.app.services.seed import seed_demo
 
 
 Base.metadata.create_all(bind=engine)
+seed_demo()
 
 
 app = FastAPI(
